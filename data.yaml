@@ -1,0 +1,15 @@
+names:
+- A
+- B
+- C
+- Left
+- Right
+- Straight
+- X
+- Y
+- Z
+nc: 9
+path: D:/yolo model finetune/NXPCUP_2026.v2-v1_a.yolov8
+test: test/images
+train: train/images
+val: valid/images
